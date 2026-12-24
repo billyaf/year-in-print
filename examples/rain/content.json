@@ -1,0 +1,73 @@
+{
+  "language": "id",
+  "thresholds": [
+    20,
+    50
+  ],
+  "pattern": "ripple",
+  "publisher": "Stasiun Hujan Rawasunyi",
+  "title": "Setahun\nhujan",
+  "kind": "Laporan Tahunan 2026",
+  "gap_label": "{gap} hari\ntanpa hujan",
+  "contents_title": "Isi",
+  "contents": [
+    [
+      "Hujan yang tidak merata",
+      "4"
+    ],
+    [
+      "Enam bulan, hampir semua air",
+      "6"
+    ],
+    [
+      "Setiap hari dalam setahun",
+      "8"
+    ],
+    [
+      "Tiga cara air jatuh",
+      "10"
+    ]
+  ],
+  "about": "Stasiun kami mencatat satu hal: berapa banyak air yang jatuh setiap hari. Buku ini memuat {days_in_year} catatan itu, dari hari paling basah sampai {gap} hari tanpa setetes pun.",
+  "opener_title": "Hujan yang\ntidak merata",
+  "opener_text": "Tahun ini turun {total} milimeter air. Hampir semuanya datang bersamaan.",
+  "finding_title": "Enam bulan membawa {top6} persen air",
+  "finding_text": "Januari sampai Maret dan Oktober sampai Desember hampir mengisi seluruh catatan tahun ini. April sampai September hanya menyumbang {rest6} persen.\n{top_month} menjadi bulan paling basah dengan {top_month_total} milimeter. {low_month} berada di ujung lain: {low_month_total} milimeter untuk satu bulan penuh.\nBagi warga di sekitar stasiun, pola ini lebih penting daripada jumlah totalnya. Air berlimpah pada satu musim perlu disimpan untuk musim berikutnya.",
+  "numbers": [
+    [
+      "{total} mm",
+      "total hujan setahun"
+    ],
+    [
+      "{active_days} hari",
+      "ada hujan, dari {days_in_year} hari"
+    ],
+    [
+      "{peak} mm",
+      "hari paling basah, {peak_date}"
+    ]
+  ],
+  "chart_label": "Hujan per bulan, dalam milimeter",
+  "days_title": "Setiap hari dalam setahun",
+  "days_text": "Satu lingkaran untuk satu hari. Makin besar lingkarannya, makin banyak air yang jatuh. Titik merah menandai {gap} hari kering berturut-turut.",
+  "groups_title": "Tiga cara air jatuh",
+  "groups": [
+    [
+      "{low_days}",
+      "hari hujan ringan",
+      "di bawah {threshold_1} mm"
+    ],
+    [
+      "{mid_days}",
+      "hari hujan sedang",
+      "{threshold_1} sampai {threshold_2} mm"
+    ],
+    [
+      "{high_days}",
+      "hari hujan lebat",
+      "{threshold_2} mm ke atas"
+    ]
+  ],
+  "closing": "Sampul buku ini digambar dari datanya.\nSatu garis untuk\nsatu hari hujan.",
+  "colophon": "Stasiun Hujan Rawasunyi dan seluruh data di buku ini fiktif, dibuat sebagai contoh desain. Gambar air adalah simulasi dari kode.\nDisusun di Adobe InDesign lewat skrip."
+}

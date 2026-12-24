@@ -1,0 +1,11 @@
+{
+  "paper": "#e8eef1",
+  "ink": "#0d182c",
+  "muted": "#566576",
+  "primary": "#1c49c4",
+  "primary_dark": "#071a3f",
+  "primary_light": "#cfe0f5",
+  "accent": "#ec4a27",
+  "accent_dark": "#4a0f06",
+  "accent_light": "#ffe0cf"
+}
