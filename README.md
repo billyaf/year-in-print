@@ -1,6 +1,6 @@
 # year-in-print
 
-**One number a day → a 12-page book in Adobe InDesign.** Give it a year of daily values, a text file and a colour theme. You get a designed A4 report whose text, styles, swatches and charts are still live in InDesign.
+**One number a day becomes a 12-page book in Adobe InDesign.** Write down rainfall, kilometres or anything else once a day. Bring a year of those numbers, your text and a set of colours, and you get a designed A4 report. The text, styles, colours and charts stay editable in InDesign.
 
 | `examples/rain`: a rain station, in Indonesian |
 |---|
@@ -8,13 +8,13 @@
 | **`examples/running`: a running log, in English** |
 | ![All pages of the running book](docs/running.png) |
 
-Both books come from the same script. The institutions and the data are fictional.
+Both books come from the same script. Only the data, text, colours and picture pattern differ. The institutions and the data are fictional.
 
 ## What the data draws
 
-- **Cover:** one line per active day, hung from the top edge. The longest gap stays empty and gets a label.
+- **Cover:** one line per active day, hung from the top edge. A gap of a week or more gets a label.
 - **Months:** twelve bars. The six quietest months take the accent colour.
-- **Every day:** one circle per day across a full spread.
+- **Every day:** one circle per day across a full spread. The more there was, the bigger the circle.
 - **Three kinds of day:** counts for low, middle and high days, split at two thresholds you choose.
 - **Pictures:** rain on water (`ripple`) or map lines (`contour`), drawn by code in your colours. You can use your own photos instead.
 
@@ -57,7 +57,7 @@ To use photos, put any of `opener.jpg`, `contents.jpg`, `low.jpg`, `mid.jpg` and
 ## What it checks
 
 - Missing days, repeated dates, negative values, unknown `{words}` and invalid colours stop the build before InDesign opens.
-- Text that does not fit, missing fonts and pictures under 150 ppi fail the build and name the problem.
+- Text that does not fit, missing fonts and pictures under 150 ppi are reported as `FAIL`, each with its cause.
 - If you edited `report.indd` by hand, the next build keeps your version as `report-edited-<time>.indd`.
 - If `report.indd` is open, the build stops and leaves it alone.
 
